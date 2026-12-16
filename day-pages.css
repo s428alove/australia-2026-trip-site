@@ -1,0 +1,51 @@
+/* Shared day-page components from Site Master Template v1 */
+.day-page .day-layout{display:flex;flex-direction:column;max-width:850px;margin:0 auto;gap:1.25rem;padding-top:1.5rem}
+.day-page .day-layout>.timeline,.day-page .day-layout>.candidate-zone,.day-page .day-layout>.accommodation-card,.day-page .day-layout>.preparation-panel,.day-page .day-layout>.source{width:100%}
+.day-page .candidate-zone{padding:1rem 1.1rem;background:#edf1f3;border:1px solid var(--line);border-radius:.8rem}
+.day-page .candidate-zone>h2{margin-bottom:.7rem}
+.day-page .candidate-zone .optional-stops{margin:.65rem 0;background:#f7f9fa}
+.day-page .accommodation-card{order:initial}
+.day-page .preparation-panel>h2,.day-page .source>h2{margin-bottom:.6rem}
+.day-page .source{font-size:.8125rem;padding:.8rem .2rem;color:var(--muted)}
+.day-page .source p{font-size:.8125rem;margin-top:.3rem}
+.day-page .source details{margin-top:.35rem;border-top:1px solid var(--line)}
+.day-page .source summary{font-size:.8125rem;min-height:44px}
+.day-page .status,.day-page .tag,.day-page .evidence{font-weight:650}
+.day-page .state-confirmed{background:#e3f4f3;color:#07515a}
+.day-page .state-pending{background:#fff2d9;color:#704509}
+.day-page .state-candidate{background:#edf0f5;color:#445365}
+.day-page .state-today{background:#e8f3f8;color:#24566a}
+.day-page #today-check{max-width:850px;margin:1rem auto 0}
+.day-page .action-check-card{padding:1rem 1.1rem;background:#f7fbfc;border:1px solid #c7dfe3;border-left:4px solid var(--teal);border-radius:.8rem;box-shadow:0 5px 16px #103f480b}
+.day-page .action-check-card h3{color:var(--ink);font-size:1.08rem;letter-spacing:0}
+.day-page .action-check-card .check-list{display:grid;gap:.45rem;margin:.7rem 0 0;padding:0;list-style:none}
+.day-page .action-check-card .check-row{min-height:44px;padding:.65rem .75rem;border:1px solid #dce9eb;border-radius:.55rem;background:#fff;color:#274a53}
+.day-page .action-check-card .check-row:last-child{padding-bottom:.65rem}
+.day-page .preparation-panel{margin-bottom:0}
+.day-page .map-pin{min-width:44px;min-height:44px}
+.day-page details>summary{min-height:44px;display:flex;align-items:center}
+.day-page .route-option{flex-basis:100%;font-size:.85rem;color:var(--muted)}
+.day-page .candidate-statuses{display:flex;flex-wrap:wrap;gap:.4rem;margin-bottom:.7rem}
+.day-page .candidate-zone .optional-list>div{padding:.85rem;background:#f7f9fa;border:1px solid var(--line);border-radius:.65rem}
+.day-page .candidate-zone .optional-list p{margin-top:.55rem}
+.day-page .timeline .flex-option{background:#edf1f3;border-color:#cfdadd;color:#445365}
+.day-page .timeline .flex-option .marker{background:#71808a;color:#fff}
+.day-page .timeline .flex-option .eyebrow{display:flex;align-items:center;min-height:28px}
+.day-page .timeline .flex-option .status{margin:0}
+.day-page .timeline .flex-option .map.secondary{background:#f7f9fa}
+.day-page .timeline .stay-stop{background:#f7fafb;border-color:#a9cdd3}
+.day-page .timeline .stay-stop .marker{background:var(--ink);color:#fff}
+.day-page .timeline .travel-strip{display:flex;flex-wrap:wrap;align-items:center;gap:.18rem;min-height:44px;margin:-.4rem 0 .8rem 1.1rem;padding:.35rem .25rem .45rem 1.15rem;border-left:1px solid var(--line);color:var(--muted);font-size:.875rem;line-height:1.45}
+.day-page .timeline .travel-strip strong{color:#3c5961;font-weight:650}
+.day-page .timeline .transition-card{width:auto;margin:0 0 1.25rem 1.1rem;padding:1rem 1.1rem;background:#f7fafb;border:1px solid #d4e3e6;border-left:4px solid #8fbac2;border-radius:.7rem;color:#36545c}
+.day-page .timeline .transition-card>span:first-child,.day-page .timeline .transition-card>.eyebrow{display:block;margin:0 0 .35rem;color:var(--teal);font-size:.875rem;font-weight:700}
+.day-page .timeline .transition-card p{margin-top:.35rem}
+.day-page .timeline .transition-card .place-heading{font-size:1.05rem}
+.day-page .timeline .road-decision{background:#f5f8f9;border-left-color:#718b92}
+.day-page .preparation-panel>.check-list{margin-top:.25rem}
+.day-page .day-end.cairns-adjacent{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.75rem}
+.day-page .day-end.cairns-adjacent a{display:flex;align-items:center;min-width:0;min-height:44px;overflow-wrap:anywhere}
+.day-page .day-end.cairns-adjacent .day-prev{grid-column:1;text-align:left;justify-content:flex-start}
+.day-page .day-end.cairns-adjacent .day-next{grid-column:2;text-align:right;justify-content:flex-end}
+@media(max-width:780px){.day-page .day-layout{padding-top:1rem;gap:1rem}.day-page .candidate-zone{padding:.9rem}.day-page .section-title{margin-bottom:1rem}.day-page .source{padding:.7rem .1rem}.day-page .action-check-card{padding:.9rem}.day-page .timeline .travel-strip{margin-left:.75rem;padding-left:.9rem}.day-page .timeline .transition-card{margin-left:.75rem;padding:.9rem}.day-page .day-end.cairns-adjacent{gap:.45rem}.day-page .day-end.cairns-adjacent a{padding:.75rem .65rem;font-size:.875rem}}
+@media(max-width:420px){.fremantle-page .hero-banner .hero-overlay h1{font-size:1.4rem;letter-spacing:-.04em}}
